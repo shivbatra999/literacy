@@ -25,7 +25,7 @@ export const appDataSchema = z.object({
   saved: z.array(savedItemSchema).max(500),
   workflows: z.array(savedItemSchema).max(200).default([]),
   history: z.array(z.string().max(300)).max(100),
-  theme: z.enum(["light", "dark"]),
+  theme: z.enum(["light", "dark", "system"]),
   reducedMotion: z.boolean(),
   fontSize: z.number().int().min(12).max(20),
   mode: z.enum(["simulation", "live"]),
